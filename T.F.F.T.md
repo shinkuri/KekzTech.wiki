@@ -18,7 +18,7 @@ Dimensions have the format Width x Depth or Width x Height x Depth
 ## Static blocks
 - 5x5 base plate built with T.F.F.T Casings
 - 3x7x3 pillar built with Storage Field Blocks - Tiers can be freely combined
-- 5x7x5 hollow IC2 Reinforced Glass shell around the inner pillar
+- 5x7x5 IC2 Reinforced Glass shell around the inner pillar
 - 5x5 roof plate built with T.F.F.T Casings
 ## Controller, Hatches, etc
 - The Controller is placed in the center of the roof plate
