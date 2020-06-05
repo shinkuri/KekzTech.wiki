@@ -9,7 +9,7 @@ Content tagged as [WIP] will most likely not show up in releases until it's done
 ## GregTech Addons / Other tech-related things
 - Solid-Oxide Fuel Cell
 - [T.F.F.T](https://github.com/kekzdealer/KekzTech/wiki/T.F.F.T)
-- Lapotronic Supercapacitor
+- [Lapotronic Supercapacitor](https://github.com/kekzdealer/KekzTech/wiki/Lapotronic-Supercapacitor)
 - [WIP] Space Elevator
 - [WIP] Modular Nuclear Reactor
 - [WIP] Item Server
