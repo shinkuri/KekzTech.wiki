@@ -34,3 +34,33 @@ Finally the passive loss rate is increased by 20% for each maintenance issue. Th
 
 # TecTech Laser Hatches
 Laser Hatches are an energy transmission solution that allow transmitting power with extremely high amperage in a straight line. Support for Laser Hatches is only enabled when UV-tier Borosilicate Glass is used.
+
+# Tutorial: How to build (by PoroCoro)
+
+## Step 1
+
+First you need to build a `5x2x5` base of Lapotronic Super Capacitor Casing with the Lapotronic Supercapacitor in the bottom center.
+In this base you need to also add 
+ - 1 maintenance hatch,
+ - 1 energy hatch for power input and 
+ - 1 dynamo hatch for power output. 
+
+You can choose the `x1`,`x4`,`x16`,`x64` amps energy/dynamo hatch.
+
+![](https://cdn.discordapp.com/attachments/234936569360809996/747493915866824734/2020-08-24_16.37.48.png)
+
+## Step 2
+
+Then you need to make a pillar of `3x(1 up to 15)x3` of Lapotronic Capacitor `IV`/`LUV`/`ZPM`/`UV`.
+
+![](https://cdn.discordapp.com/attachments/234936569360809996/747493966131363920/2020-08-24_16.38.22.png)
+
+## Step 3
+
+Lastly you need to incase this pillar with borosilicate glass. Borosilicate glass range from `HV` tier (Borosilicate glass block) up to `UV` tier (Osmium Reinforced Borosilicate glass block). The tier of  glass that you need to use correspond to the highest tier of Lapotronic Capacitor inside the pillar, minus 2 tier. Meaning that if your pillar is made of IV Lapotronic Capacitor, you need to use the HV tier of glass so Borosilicate glass block. But if you have at least 1 LUV Lapotronic Capacitor you need to upgrade all the glass blocks to EV tier so Nickel Reinforced Borosilicate glass block.
+
+![](https://cdn.discordapp.com/attachments/234936569360809996/747494021147918496/2020-08-24_16.39.03.png)
+
+Once this is done you only have to use the soft mallet on the Lapotronic Supercapacitor and the structure will work.
+
+![](https://cdn.discordapp.com/attachments/234936569360809996/747494129801625821/2020-08-24_16.40.19.png)
