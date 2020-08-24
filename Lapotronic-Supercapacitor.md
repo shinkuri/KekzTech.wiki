@@ -47,7 +47,7 @@ In this base you need to also add
 
 You can choose the `x1`,`x4`,`x16`,`x64` amps energy/dynamo hatch.
 
-![](https://cdn.discordapp.com/attachments/234936569360809996/747493915866824734/2020-08-24_16.37.48.png)
+![](https://cdn.discordapp.com/attachments/234936569360809996/747526417230725190/LapotronicTutorial1.png)
 
 ## Step 2
 
