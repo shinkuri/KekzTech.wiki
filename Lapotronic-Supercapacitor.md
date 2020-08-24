@@ -35,7 +35,7 @@ Finally the passive loss rate is increased by 20% for each maintenance issue. Th
 # TecTech Laser Hatches
 Laser Hatches are an energy transmission solution that allow transmitting power with extremely high amperage in a straight line. Support for Laser Hatches is only enabled when UV-tier Borosilicate Glass is used.
 
-# Tutorial: How to build (by PoroCoro)
+# Tutorial: How to build (by PoroCoco)
 
 ## Step 1
 
